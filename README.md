@@ -37,7 +37,7 @@ The model predicts games using 10-game rolling averages for both the home and aw
 
 - Training data: NBA Database on Kaggle (Wyatt Walsh).
 - Live game schedules: fetched dynamically with the `nba_api` library.
-- Team stats: `latest_team_stats.csv` is a static snapshot from December 2025, so predictions reflect team form at that point, not current form.
+- Team stats: `latest_team_stats.csv` is a static snapshot from 2022-23 season, so predictions reflect team form at that point, not current form.
 
 ## Limitations
 
@@ -55,6 +55,6 @@ The model and scaler were saved with scikit-learn 1.6.1. Use the pinned versions
 - `app.py`: Streamlit web interface
 - `nba_predication_model.pkl`: Trained Logistic Regression model
 - `nba_predication_scaler.pkl`: Scaler used to normalize input data
-- `latest_team_stats.csv`: Snapshot of each team's 10-game rolling averages (December 2025)
+- `latest_team_stats.csv`: Snapshot of each team's 10-game rolling averages (2022-23 season)
 - `requirements.txt`: Python libraries needed to run the project
 - `images/nbaPredication.png`: Screenshot of the running app
